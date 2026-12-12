@@ -5,18 +5,28 @@
 # https://docs.github.com/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file
 
 version: 2
+
+# Minor and patch updates arrive as one pull request per ecosystem and week,
+# so they are merged once instead of one by one with a rebase in between.
+# Majors stay separate: each one needs its own check for known blockers.
 updates:
   - package-ecosystem: "composer"
     directory: "/"
     schedule:
       interval: "weekly"
       day: "saturday"
+    groups:
+      minor-and-patch:
+        update-types: ["minor", "patch"]
 
   - package-ecosystem: "npm"
     directory: "/"
     schedule:
       interval: "weekly"
       day: "saturday"
+    groups:
+      minor-and-patch:
+        update-types: ["minor", "patch"]
 
   - package-ecosystem: "github-actions"
     directory: "/"
@@ -28,3 +38,5 @@ updates:
       codeql-action:
         patterns:
           - "github/codeql-action*"
+      minor-and-patch:
+        update-types: ["minor", "patch"]
