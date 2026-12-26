@@ -5,27 +5,10 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns="https://getpsalm.org/schema/config"
     xsi:schemaLocation="https://getpsalm.org/schema/config vendor/vimeo/psalm/config.xsd"
-    errorBaseline="tests/psalm-baseline.xml"
 >
     <!--
-        Both runs share the baseline. It holds only the MissingDependency entries for
-        OCP\Template, which taint mode reports as well. Add nothing to it that taint
-        mode does not report: "composer psalm:taint" would then fail with
-        UnusedBaselineEntry instead of with a finding about data flow.
-
         findUnusedCode is off: psalm does not know that Nextcloud wires controllers and
         services through dependency injection, so it reports them as unused.
-
-        Do NOT replace the baseline by suppressing MissingDependency below. That changes
-        the analysis, not just the reporting: psalm stops analysing calls on a class
-        whose parent it reports as missing, and resumes once the report is suppressed.
-        OCP\Template extends the private \OC_Template, which the OCP package does not
-        ship, so suppressing it produces "no constructor" and "no assign" for every
-        "new Template(...)" — errors with no apparent cause.
-
-        Note for whoever edits this: an XML comment must not contain two hyphens in a
-        row, so no command line flag can be written here with its dashes. Doing that
-        turns the whole file into "Missing psalm node".
     -->
     <projectFiles>
         <!-- lib only, so templates/ is not covered. The three templates here are almost
@@ -35,6 +18,10 @@
     <extraFiles>
         <directory name="vendor" />
     </extraFiles>
+    <stubs>
+        <!-- OCP\Template extends a private server class that the OCP package lacks. -->
+        <file name="tests/stubs/oc_template.php" />
+    </stubs>
     <issueHandlers>
         <MissingOverrideAttribute errorLevel="suppress" />
     </issueHandlers>
