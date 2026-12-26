@@ -41,8 +41,8 @@
     "eslint": "^10.17.0",
     "vue-loader": "^15.11.1",
     "vue-template-compiler": "^2.7.16",
-    "webpack": "^5.114.2",
-    "webpack-cli": "^7.3.3",
+    "webpack": "^5.114.4",
+    "webpack-cli": "^7.3.4",
     "webpack-merge": "^6.0.1"
   },
   "overrides": {
