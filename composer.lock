@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "fc007b1c08e6494b18c0312a500d6bb5",
+    "content-hash": "95e02cc3d01db59a3ba9c5dc79353557",
     "packages": [],
     "packages-dev": [
         {
@@ -57,8 +57,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-03T21:12:20+00:00",
-            "published-time": "2026-12-03T21:32:37+00:00"
+            "time": "2026-12-03T21:12:20+00:00"
         },
         {
             "name": "nextcloud/coding-standard",
@@ -103,8 +102,7 @@
                 "issues": "https://github.com/nextcloud/coding-standard/issues",
                 "source": "https://github.com/nextcloud/coding-standard/tree/v1.5.0"
             },
-            "time": "2026-05-19T18:30:09+00:00",
-            "published-time": "2026-05-20T06:24:52+00:00"
+            "time": "2026-05-19T18:30:09+00:00"
         },
         {
             "name": "nextcloud/ocp",
@@ -148,8 +146,7 @@
                 "issues": "https://github.com/nextcloud-deps/ocp/issues",
                 "source": "https://github.com/nextcloud-deps/ocp/tree/v30.0.9"
             },
-            "time": "2025-03-31T13:55:31+00:00",
-            "published-time": "2025-04-11T00:48:57+00:00"
+            "time": "2025-03-31T13:55:31+00:00"
         },
         {
             "name": "php-cs-fixer/shim",
@@ -207,21 +204,20 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-03T17:54:54+00:00",
-            "published-time": "2026-12-03T17:55:06+00:00"
+            "time": "2026-12-03T17:54:54+00:00"
         },
         {
             "name": "psalm/phar",
-            "version": "7.45.2",
+            "version": "7.48.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/psalm/phar.git",
-                "reference": "4af756f874c2ae5b0f80c4499788a58a17f1e429"
+                "reference": "883d1c3ac95ee617dcf96ad1d03a4ba122faa69d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/psalm/phar/zipball/4af756f874c2ae5b0f80c4499788a58a17f1e429",
-                "reference": "4af756f874c2ae5b0f80c4499788a58a17f1e429",
+                "url": "https://api.github.com/repos/psalm/phar/zipball/883d1c3ac95ee617dcf96ad1d03a4ba122faa69d",
+                "reference": "883d1c3ac95ee617dcf96ad1d03a4ba122faa69d",
                 "shasum": ""
             },
             "require": {
@@ -242,10 +238,9 @@
             "description": "Composer-based Psalm Phar",
             "support": {
                 "issues": "https://github.com/psalm/phar/issues",
-                "source": "https://github.com/psalm/phar/tree/7.45.2"
+                "source": "https://github.com/psalm/phar/tree/7.48.2"
             },
-            "time": "2026-12-20T01:33:51+00:00",
-            "published-time": "2026-12-20T01:34:01+00:00"
+            "time": "2026-12-23T00:48:32+00:00"
         },
         {
             "name": "psalm/psalm-plugin-api",
@@ -280,8 +275,7 @@
                 "issues": "https://github.com/psalm/psalm-plugin-api/issues",
                 "source": "https://github.com/psalm/psalm-plugin-api/tree/0.5.8"
             },
-            "time": "2026-12-18T19:16:23+00:00",
-            "published-time": "2026-12-18T19:16:27+00:00"
+            "time": "2026-12-18T19:16:23+00:00"
         },
         {
             "name": "psr/clock",
@@ -329,8 +323,7 @@
                 "issues": "https://github.com/php-fig/clock/issues",
                 "source": "https://github.com/php-fig/clock/tree/1.0.0"
             },
-            "time": "2022-11-25T14:36:26+00:00",
-            "published-time": "2022-11-25T14:59:22+00:00"
+            "time": "2022-11-25T14:36:26+00:00"
         },
         {
             "name": "psr/container",
@@ -383,8 +376,7 @@
                 "issues": "https://github.com/php-fig/container/issues",
                 "source": "https://github.com/php-fig/container/tree/2.0.2"
             },
-            "time": "2021-11-05T16:47:00+00:00",
-            "published-time": "2021-11-05T16:53:27+00:00"
+            "time": "2021-11-05T16:47:00+00:00"
         },
         {
             "name": "psr/event-dispatcher",
@@ -434,8 +426,7 @@
                 "issues": "https://github.com/php-fig/event-dispatcher/issues",
                 "source": "https://github.com/php-fig/event-dispatcher/tree/1.0.0"
             },
-            "time": "2019-01-08T18:20:26+00:00",
-            "published-time": "2019-03-25T15:31:44+00:00"
+            "time": "2019-01-08T18:20:26+00:00"
         },
         {
             "name": "psr/log",
@@ -485,8 +476,7 @@
             "support": {
                 "source": "https://github.com/php-fig/log/tree/2.0.0"
             },
-            "time": "2021-07-14T16:41:46+00:00",
-            "published-time": "2021-07-14T16:46:06+00:00"
+            "time": "2021-07-14T16:41:46+00:00"
         }
     ],
     "aliases": [],
@@ -501,5 +491,5 @@
     "platform-overrides": {
         "php": "8.2"
     },
-    "plugin-api-version": "2.11.0"
+    "plugin-api-version": "2.9.0"
 }
